@@ -1,0 +1,14 @@
+node_modules/
+dist/
+__pycache__/
+.streamlit/
+.venv/
+venv/
+*.pyc
+*.pyo
+*.pyd
+.env
+output/
+mapping/
+.DS_Store
+Thumbs.db
